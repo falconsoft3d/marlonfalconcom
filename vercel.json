@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "pages/api/tienda/catalogo.js": { "maxDuration": 60 },
+    "pages/api/tienda/sitemap.js": { "maxDuration": 60 }
+  }
+}
