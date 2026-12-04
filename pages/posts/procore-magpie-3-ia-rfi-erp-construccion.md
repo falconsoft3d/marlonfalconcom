@@ -8,6 +8,8 @@ author: Marlon Falcon Hernandez
 
 # Procore Magpie 3.0: qué aporta la IA a las consultas de obra
 
+![Responsable de obra revisando un plano frente a una estructura en construcción](/images/blog/ia-dic-2026/procore-magpie-portada.webp)
+
 Cuando una consulta técnica retrasa un frente de obra, normalmente no basta con encontrar el documento donde se abrió. Hay que saber quién debe contestar, qué actividad depende de la respuesta y si ya hay una compra comprometida. Ese cruce de información es donde una IA bien integrada puede empezar a ahorrar tiempo.
 
 El 19 de noviembre de 2026, Procore pasó a **Magpie 3.0**, su motor de razonamiento para Procore AI y Datagrid. Según su [documentación oficial](https://v2.support.procore.com/en-gb/faq-what-is-magpie-in-procore-ai), el motor puede consultar varios registros en una misma tarea y combinar lo que encuentra. Entre los ejemplos del fabricante están revisar varias solicitudes de información técnica (RFI) y contrastar planos con el mismo título para evitar usar una revisión obsoleta. La actualización no se aplica por defecto a todos los agentes personalizados existentes: Procore indica que estos deben migrarse manualmente.
@@ -17,6 +19,10 @@ El 19 de noviembre de 2026, Procore pasó a **Magpie 3.0**, su motor de razonami
 En lugar de pedirle a un agente que «analice toda la obra», empezaría con una pregunta de la reunión semanal: **¿qué consultas pendientes bloquean trabajos previstos para los próximos siete días?**
 
 Para contestarla bien, cada consulta debe vincularse con una actividad del cronograma o, como mínimo, con un frente de obra. El resultado debería incluir la fecha en que se necesita la respuesta, el responsable y el enlace al registro original. Si falta el vínculo con el cronograma, prefiero que el sistema diga «no puedo determinar el impacto» antes de que asigne una prioridad de memoria.
+
+![Cuatro pasos: identificar la RFI, vincularla al cronograma, cruzarla con la orden de compra y decidir con evidencia](/images/blog/ia-dic-2026/procore-magpie-diagrama.svg)
+
+*Ejemplo de flujo entre la oficina técnica, la planificación y compras.*
 
 ## Qué haría desde el ERP
 

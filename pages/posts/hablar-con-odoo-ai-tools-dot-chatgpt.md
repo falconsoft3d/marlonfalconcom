@@ -8,6 +8,8 @@ author: Marlon Falcon Hernandez
 
 # Cómo hablar con Odoo usando ai_tools y un Dot de ChatGPT
 
+![Una persona habla al móvil junto a una pantalla con registros de un ERP](/images/blog/ia-dic-2026/odoo-dot-portada.webp)
+
 «Kevin, ¿cuántas facturas de cliente de noviembre siguen con saldo pendiente?». Esa es la clase de pregunta que quería hacer sin abrir Odoo y reconstruir filtros cada vez. Para eso conecté mi Dot de ChatGPT, al que llamo Kevin, a una API de mi ERP mediante un módulo propio: **`ai_tools`**.
 
 La voz es la entrada. El Dot interpreta la pregunta, usa la conexión configurada para hacer una consulta y explica lo que devolvió Odoo. El ERP sigue siendo quien decide a qué registros puede acceder la integración. **Instalar el módulo no conecta por sí solo ChatGPT a Odoo**: también hace falta un entorno o una integración autorizada que pueda invocar la API. Darle una URL a cualquier conversación de voz no activa ese acceso.
@@ -42,6 +44,10 @@ curl --fail-with-body --silent --show-error \
 La consulta solo devuelve un recuento: facturas de cliente contabilizadas, **emitidas** en noviembre y con saldo pendiente. No distingue por sí sola si están vencidas. Si la pregunta fuera «¿cuáles están vencidas?», habría que definir también la fecha de corte y comprobar la fecha de vencimiento.
 
 ## 3. Pasar de la consulta a una conversación
+
+![La pregunta por voz pasa al Dot, que consulta ai_tools; Odoo aplica los permisos y el Dot devuelve el resultado](/images/blog/ia-dic-2026/odoo-dot-diagrama.svg)
+
+*El módulo y la conexión autorizada cumplen funciones distintas.*
 
 En mi caso, uso el [modo de voz de ChatGPT](https://help.openai.com/en/articles/20001274-chatgpt-voice) para hablar con el Dot. Cuando necesito un dato nuevo, el flujo es: comprobar la conexión, identificar el modelo y sus campos, aplicar el filtro en Odoo y devolver únicamente el resultado necesario. Si hay varias compañías, prefiero que pregunte cuál antes de darme una cifra que podría mezclar cuentas.
 
