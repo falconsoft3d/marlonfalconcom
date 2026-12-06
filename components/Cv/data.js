@@ -107,7 +107,7 @@ export const cv = {
         texto: 'Orquestador de hosting para instancias de Odoo.',
         stack: 'Django · Docker · Odoo'
       },
-      { nombre: 'FalconERP', web: 'falconerp.xyz', texto: 'ERP ligero para pequeñas empresas.', stack: 'Next.js · TypeScript' },
+      { nombre: 'FalconERP', texto: 'ERP ligero para pequeñas empresas.', stack: 'Next.js · TypeScript' },
       {
         nombre: 'OpenAttendify',
         web: 'openattendify.xyz',
@@ -229,7 +229,7 @@ export const cv = {
         texto: 'Hosting orchestrator for Odoo instances.',
         stack: 'Django · Docker · Odoo'
       },
-      { nombre: 'FalconERP', web: 'falconerp.xyz', texto: 'Lightweight ERP for small businesses.', stack: 'Next.js · TypeScript' },
+      { nombre: 'FalconERP', texto: 'Lightweight ERP for small businesses.', stack: 'Next.js · TypeScript' },
       {
         nombre: 'OpenAttendify',
         web: 'openattendify.xyz',
