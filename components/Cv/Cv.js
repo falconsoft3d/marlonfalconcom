@@ -105,7 +105,7 @@ export default function Cv({ lang = 'es' }) {
                   {d.proyectos.map((p) => (
                     <div className="cv-project" key={p.nombre}>
                       <h3>{p.nombre}</h3>
-                      <a href={`https://${p.web}`}>{p.web}</a>
+                      {p.web && (<a href={`https://${p.web}`}>{p.web}</a>)}
                       <p>{p.texto}</p>
                       <span className="cv-stack">{p.stack}</span>
                     </div>
