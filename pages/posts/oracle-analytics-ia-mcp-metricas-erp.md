@@ -8,6 +8,8 @@ author: Marlon Falcon Hernandez
 
 # Oracle Analytics prueba consultas de IA sobre las métricas del ERP
 
+![Panel de compras con tres filas de datos](/images/blog/ia-dic-2026/oracle-dic07-portada.svg)
+
 El viernes, dirección pide saber cuánto queda comprometido en compras. El ERP tiene los pedidos, las recepciones y las facturas, pero esos tres registros no responden a la misma pregunta. Si la IA mezcla lo pendiente de recibir con lo recibido pero no facturado, puede devolver un número razonable que lleve a una decisión equivocada.
 
 En sus [notas de noviembre de 2026](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acswn/), Oracle documentó una herramienta **en vista previa** para ejecutar consultas SQL desde un cliente de IA conectado al servidor MCP de Oracle Analytics Cloud. La consulta se hace sobre el modelo semántico de Analytics: la capa donde se definen las medidas, las relaciones y el nivel de detalle con que se analizan los datos. No significa que la IA tenga acceso directo al ERP ni que sepa por sí sola cuál es el indicador que la empresa necesita. El resultado depende del modelo disponible y de lo que se le pida.
@@ -21,6 +23,10 @@ En un ejemplo ficticio, una constructora compra 100 unidades a 50 € cada una. 
 - **3.000 € del pedido todavía sin facturar:** la suma de las dos anteriores.
 
 Para logística interesa la primera cifra. Para preparar el cierre, la segunda puede servir como punto de partida para revisar un devengo. Para compras, la tercera responde a otra pregunta. Yo evitaría llamar a las tres «comprometido»: pondría el nombre, la unidad de medida y la fecha de corte en el propio informe.
+
+![Del ERP al modelo semántico y al usuario autorizado: 2.000 euros pendientes de recibir, 1.000 recibidos sin facturar y 3.000 todavía sin facturar](/images/blog/ia-dic-2026/oracle-dic07-diagrama.svg)
+
+*Las tres cifras parten del mismo pedido. Los permisos del usuario delimitan qué obras puede consultar la IA.*
 
 ## Cómo probarlo con un ERP
 
