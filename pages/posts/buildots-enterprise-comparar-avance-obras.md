@@ -8,6 +8,8 @@ author: Marlon Falcon Hernandez
 
 # Buildots Enterprise: cómo comparar el avance de dos obras sin mezclar mediciones
 
+![Dos obras con bandejas eléctricas y un tablero común de avance](/images/blog/ia-dic-2026/buildots-dic12-portada.svg)
+
 Una obra declara 400 metros de bandeja instalados y otra, 360. ¿Cuál va mejor? Antes de llevar esas cifras a un comité, preguntaría dos cosas: cuántos metros estaban previstos a la fecha de corte y qué entiende cada equipo por «instalado».
 
 El 1 de diciembre de 2026, [Buildots anunció el lanzamiento de Buildots Enterprise](https://www.prnewswire.com/news-releases/buildots-enterprise-launches-providing-a-new-ai-ready-data-backbone-for-construction-302953781.html) y comunicó que ya estaba disponible. Según la empresa, la plataforma reúne los datos de varias obras bajo criterios comunes para comparar el avance respecto al plan y usar rendimientos históricos al revisar nuevos cronogramas. [Buildots también describe a Dot](https://buildots.com/blog/introducing-buildots-enterprise-construction-data-backbone/), su asistente de IA, como una forma de pedir informes que cruzan datos de toda la cartera.
@@ -22,6 +24,8 @@ Supongamos que en ambas obras se planificaron **500 metros acumulados a la misma
 - **Obra B:** 360 metros recibidos. El avance instalado sigue **sin verificar**. Calcular un 72 % con el albarán respondería a una pregunta de suministro, no de ejecución.
 
 Que falte una medición en B tampoco significa que haya cero metros colocados. Significa que todavía no se puede comparar la ejecución. El siguiente paso es pedir el parte o la medición de campo, sin modificar el cronograma ni usar el albarán como respaldo para certificar.
+
+![Plan de 500 m por obra. A: 400 m instalados, 80 %. B: 360 m recibidos no verifican instalación; una medición de 300 m instalados da 60 %, 20 puntos menos que A.](/images/blog/ia-dic-2026/buildots-dic12-diagrama.svg)
 
 ## Una prueba corta antes de usar el informe
 
