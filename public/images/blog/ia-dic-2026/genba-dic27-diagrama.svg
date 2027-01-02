@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 610" role="img" aria-labelledby="t d">
+<title id="t">Comparativo de alcance y coste para una barandilla</title><desc id="d">A incluye todos los servicios por 14000 euros. B ofrece 12500 más montaje estimado de 1600 y transporte estimado de 400, total 14500. B supera A por 500 euros.</desc>
+<rect width="1200" height="610" rx="22" fill="#edf5f5"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="50" y="63" font-size="35" font-weight="700" fill="#17374c">El precio de oferta no es el coste comparable</text><text x="50" y="105" font-size="22" fill="#4a6876">Ejemplo ficticio · 100 m de barandilla · importes sin IVA</text>
+<text x="70" y="164" font-size="23" font-weight="700" fill="#17374c">A · suministro, montaje y transporte incluidos</text>
+<rect x="70" y="181" width="896" height="68" rx="10" fill="#1e7668"/><text x="518" y="223" font-size="28" fill="#fff" text-anchor="middle" font-weight="700">14.000 €</text>
+<text x="70" y="304" font-size="23" font-weight="700" fill="#17374c">B · alcance completado con costes estimados</text>
+<rect x="70" y="321" width="800" height="68" rx="9" fill="#426d89"/><rect x="870" y="321" width="102.4" height="68" fill="#e1a557"/><rect x="972.4" y="321" width="25.6" height="68" fill="#c86d38"/>
+<text x="470" y="364" font-size="28" fill="#fff" text-anchor="middle" font-weight="700">12.500 €</text><text x="1015" y="363" font-size="25" fill="#17374c" font-weight="700">14.500 €</text>
+<g font-size="19" fill="#385a69"><rect x="70" y="421" width="20" height="20" rx="3" fill="#426d89"/><text x="100" y="438">Oferta original</text><rect x="330" y="421" width="20" height="20" rx="3" fill="#e1a557"/><text x="360" y="438">Montaje: 1.600 €</text><rect x="650" y="421" width="20" height="20" rx="3" fill="#c86d38"/><text x="680" y="438">Transporte: 400 €</text></g>
+<rect x="70" y="472" width="1060" height="99" rx="14" fill="#d8e9e9"/><text x="96" y="510" font-size="26" font-weight="700" fill="#17374c">B costaría 500 € más</text><text x="96" y="548" font-size="22" fill="#385a69">Confirmar las exclusiones y sus importes antes de adjudicar.</text></g></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+<title id="t">Comparar ofertas de obra</title><desc id="d">Dos documentos de proveedores con distinto alcance se revisan antes de elegir una oferta.</desc>
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#90abba" stroke-opacity=".16"/></pattern></defs>
+<rect width="1200" height="630" rx="26" fill="#162e46"/><rect width="1200" height="630" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="60" y="82" font-size="24" font-weight="700" letter-spacing="3" fill="#7bd9ce">IA · COMPRAS · CONSTRUCCIÓN</text><text x="60" y="149" font-size="52" font-weight="700" fill="#fff">Comparar ofertas de obra</text><text x="60" y="198" font-size="28" fill="#c6dce5">Mismo alcance, distinta propuesta económica</text>
+<g><rect x="70" y="240" width="470" height="308" rx="18" fill="#f3f8f8"/><rect x="660" y="240" width="470" height="308" rx="18" fill="#f3f8f8"/>
+<text x="104" y="287" font-size="26" font-weight="700" fill="#203c51">Oferta A</text><text x="694" y="287" font-size="26" font-weight="700" fill="#203c51">Oferta B</text>
+<rect x="104" y="305" width="402" height="44" rx="7" fill="#d3ece4"/><rect x="694" y="305" width="402" height="44" rx="7" fill="#d3ece4"/><text x="125" y="335" font-size="23" fill="#165e51">✓ Suministro</text><text x="715" y="335" font-size="23" fill="#165e51">✓ Suministro</text>
+<rect x="104" y="360" width="402" height="44" rx="7" fill="#d3ece4"/><rect x="694" y="360" width="402" height="44" rx="7" fill="#f9e3cb"/><text x="125" y="390" font-size="23" fill="#165e51">✓ Montaje</text><text x="715" y="390" font-size="23" fill="#9a4f20">! Montaje excluido</text>
+<rect x="104" y="415" width="402" height="44" rx="7" fill="#d3ece4"/><rect x="694" y="415" width="402" height="44" rx="7" fill="#f9e3cb"/><text x="125" y="445" font-size="23" fill="#165e51">✓ Transporte</text><text x="715" y="445" font-size="23" fill="#9a4f20">! Transporte excluido</text>
+<text x="104" y="516" font-size="30" fill="#203c51" font-weight="700">Alcance completo</text><text x="694" y="516" font-size="30" fill="#203c51" font-weight="700">Completar valoración</text></g>
+<circle cx="600" cy="394" r="44" fill="#efb967"/><text x="600" y="411" font-size="45" font-weight="700" fill="#162e46" text-anchor="middle">≠</text><text x="60" y="595" font-size="18" fill="#bed9e4">GENBA Dock · Comparativo ilustrativo</text></g></svg>
